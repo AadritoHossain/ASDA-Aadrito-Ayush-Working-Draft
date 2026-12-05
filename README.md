@@ -1,6 +1,6 @@
 # Classifying cars by model-year era
 
-Aadrito Hossain and Ayush · Applied Statistics and Data Science I
+Aadrito Hossain and Ayush Khandelwal· Applied Statistics and Data Science I
 
 Can fuel economy, displacement, horsepower, weight, acceleration and cylinder count distinguish cars from three model-year eras? On 398 cars, the best observed models classified **71.9%** of held-out cars correctly, compared with **46.2%** when always predicting the largest era.
 
