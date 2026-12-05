@@ -1,7 +1,0 @@
-Auto MPG dataset attribution
-
-R. Quinlan (1993), Auto MPG. DOI 10.24432/C5859H.
-Licensed under Creative Commons Attribution 4.0 International
-(https://creativecommons.org/licenses/by/4.0/).
-data/auto-mpg.data preserves the distributed records. auto_mpg_numeric.csv
-contains the numeric fields used for modeling.
