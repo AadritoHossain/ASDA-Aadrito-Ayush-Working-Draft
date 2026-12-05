@@ -62,6 +62,5 @@ jupyter lab Auto_MPG_Era_Analysis.ipynb
 
 Run the cells in order to regenerate the figures and CSV tables. Five stratified outer folds evaluate predictions on held-out cars. Five inner folds tune the penalty. The pipelines fit median horsepower imputation and scaling on the training data. Feature selection uses 200 additional resamples inside each outer training fold.
 
-- [Era analysis](Auto_MPG_Era_Analysis.ipynb) — model comparisons, predictor correlations, regularization and bootstrap stability.
-- [Model exploration](Auto_MPG_Model_Exploration.ipynb) — descriptive plots, individual model fits and per-era classification diagnostics.
+- [Era analysis](Auto_MPG_Era_Analysis.ipynb) — descriptive plots, model comparisons, predictor correlations, regularization and bootstrap stability.
 - [Results tables](results/) — era summaries, model scores, confusion counts, fold-level performance and bootstrap estimates.
