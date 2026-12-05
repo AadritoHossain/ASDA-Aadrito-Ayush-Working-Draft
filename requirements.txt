@@ -2,6 +2,5 @@ numpy
 pandas
 scikit-learn>=1.2,<1.9
 matplotlib
-requests
 nbformat
 jupyterlab

@@ -1,0 +1,6 @@
+Fold,Selected,Groups,Accuracy,Macro F1
+1,"mpg, displacement, horsepower, weight, acceleration, cylinders",6,0.7375,0.7300053676865271
+2,"mpg, horsepower, weight, acceleration, cylinders",5,0.625,0.6198148529543787
+3,"mpg, displacement, horsepower, weight, acceleration, cylinders",6,0.625,0.6370485036119712
+4,"mpg, displacement, horsepower, weight, acceleration, cylinders",6,0.7088607594936709,0.7100779266263899
+5,"mpg, displacement, horsepower, weight, acceleration, cylinders",6,0.7215189873417721,0.7307608848962234
